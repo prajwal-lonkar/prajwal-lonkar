@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @prajwal-lonkar
-- 👀 I’m interested in software development , Backend roles.
-- 🌱 I’m currently learning Devops
+- 👀 I’m interested in Devops , Cloud Engineer roles.
+- 🌱 I’m currently learning DevSecOps
 - 📫 How to reach me LinkedIn ==> linkedin.com/in/prajwal-lonkar-007j
 
 <!---
